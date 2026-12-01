@@ -5,7 +5,7 @@
   "wins": 161,
   "losses": 272,
   "pushes": 1,
-  "open": 0,
+  "open": 5,
   "units_net": -9.73
  },
  "picks": [
@@ -6174,6 +6174,71 @@
    "pnl_units": 1.07,
    "final_score": "NYG 23, JAX 18",
    "why": "DraftKings is listing NYG ML +215 right now."
+  },
+  {
+   "id": "nhl-401892831-CGY-ML-+136",
+   "date": "2026-12-01",
+   "game": "CGY @ DET",
+   "pick": "CGY ML +136",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+136",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing CGY ML +136 right now."
+  },
+  {
+   "id": "nba-401910071-CHI-ML-+261",
+   "date": "2026-12-01",
+   "game": "NY @ CHI",
+   "pick": "CHI ML +261",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+261",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing CHI ML +261 right now."
+  },
+  {
+   "id": "nhl-401892836-BUF-ML-+124",
+   "date": "2026-12-01",
+   "game": "BUF @ EDM",
+   "pick": "BUF ML +124",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+124",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing BUF ML +124 right now."
+  },
+  {
+   "id": "nba-401910075-UTAH-ML-+155",
+   "date": "2026-12-01",
+   "game": "UTAH @ GS",
+   "pick": "UTAH ML +155",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+155",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing UTAH ML +155 right now."
+  },
+  {
+   "id": "cfb-401869545-TEX-ML-+295",
+   "date": "2026-12-01",
+   "game": "TEX @ UGA",
+   "pick": "TEX ML +295",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+295",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing TEX ML +295 right now."
   }
  ]
 }
