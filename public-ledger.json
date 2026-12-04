@@ -1,12 +1,12 @@
 {
  "schema": "stat-raccoon-public-ledger/1",
- "updated": "2026-12-03T09:11:35-05:00",
+ "updated": "2026-12-04T09:15:00-05:00",
  "record": {
   "wins": 168,
-  "losses": 277,
+  "losses": 280,
   "pushes": 1,
   "open": 10,
-  "units_net": -3.31
+  "units_net": -5.31
  },
  "picks": [
   {
@@ -6403,9 +6403,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+360",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "MIA 125, WSH 121",
    "why": "DraftKings is listing WSH ML +360 right now."
   },
   {
@@ -6416,9 +6417,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+136",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -1,
+   "final_score": "CLE 116, CHI 104",
    "why": "FanDuel is listing CHI ML +136 right now."
   },
   {
@@ -6429,9 +6431,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+320",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "POR 118, UTAH 109",
    "why": "FanDuel is listing UTAH ML +320 right now."
   },
   {
@@ -6472,6 +6475,45 @@
    "result": null,
    "pnl_units": null,
    "why": "FanDuel is listing CAR ML +265 right now."
+  },
+  {
+   "id": "cfb-401869535-JXST-ML-+380",
+   "date": "2026-12-04",
+   "game": "JXST @ LIB",
+   "pick": "JXST ML +380",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+380",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing JXST ML +380 right now."
+  },
+  {
+   "id": "nhl-401892856-CHI-ML-+225",
+   "date": "2026-12-04",
+   "game": "CHI @ STL",
+   "pick": "CHI ML +225",
+   "market": "moneyline",
+   "book": "FanDuel",
+   "odds": "+225",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "FanDuel is listing CHI ML +225 right now."
+  },
+  {
+   "id": "cfb-401874049-NDSU-ML-+280",
+   "date": "2026-12-04",
+   "game": "NDSU @ UNM",
+   "pick": "NDSU ML +280",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+280",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing NDSU ML +280 right now."
   }
  ]
 }
