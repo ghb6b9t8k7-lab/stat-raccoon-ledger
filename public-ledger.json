@@ -1,12 +1,12 @@
 {
  "schema": "stat-raccoon-public-ledger/1",
- "updated": "2026-12-04T09:15:00-05:00",
+ "updated": "2026-12-05T09:20:00-05:00",
  "record": {
-  "wins": 168,
-  "losses": 280,
+  "wins": 169,
+  "losses": 283,
   "pushes": 1,
-  "open": 10,
-  "units_net": -5.31
+  "open": 7,
+  "units_net": -4.66
  },
  "picks": [
   {
@@ -6445,9 +6445,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+550",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.25,
+   "final_score": "BSU 28, SDSU 17",
    "why": "DraftKings is listing SDSU ML +550 right now."
   },
   {
@@ -6484,9 +6485,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+380",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 1.9,
+   "final_score": "JXST 20, LIB 17",
    "why": "DraftKings is listing JXST ML +380 right now."
   },
   {
@@ -6497,9 +6499,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+225",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "STL 3, CHI 0",
    "why": "FanDuel is listing CHI ML +225 right now."
   },
   {
@@ -6510,10 +6513,24 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+280",
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "UNM 30, NDSU 27",
+   "why": "DraftKings is listing NDSU ML +280 right now."
+  },
+  {
+   "id": "nba-401909452-DET-ML-+181",
+   "date": "2026-12-05",
+   "game": "BOS @ DET",
+   "pick": "DET ML +181",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+181",
    "status": "open",
    "result": null,
    "pnl_units": null,
-   "why": "DraftKings is listing NDSU ML +280 right now."
+   "why": "DraftKings is listing DET ML +181 right now."
   }
  ]
 }
