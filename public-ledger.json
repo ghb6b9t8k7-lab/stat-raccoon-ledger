@@ -1,12 +1,12 @@
 {
  "schema": "stat-raccoon-public-ledger/1",
- "updated": "2026-12-05T09:20:00-05:00",
+ "updated": "2026-12-06T09:12:00-05:00",
  "record": {
   "wins": 169,
-  "losses": 283,
+  "losses": 285,
   "pushes": 1,
-  "open": 7,
-  "units_net": -4.66
+  "open": 9,
+  "units_net": -5.66
  },
  "picks": [
   {
@@ -6239,9 +6239,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+295",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "UGA 34, TEX 17",
    "why": "DraftKings is listing TEX ML +295 right now."
   },
   {
@@ -6527,10 +6528,63 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+181",
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "BOS 117, DET 103",
+   "why": "DraftKings is listing DET ML +181 right now."
+  },
+  {
+   "id": "nba-401937098-ORL-ML-+103",
+   "date": "2026-12-06",
+   "game": "ORL @ CLE",
+   "pick": "ORL ML +103",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+103",
    "status": "open",
    "result": null,
    "pnl_units": null,
-   "why": "DraftKings is listing DET ML +181 right now."
+   "why": "DraftKings is listing ORL ML +103 right now."
+  },
+  {
+   "id": "nba-401937099-WSH-ML-+361",
+   "date": "2026-12-06",
+   "game": "WSH @ NY",
+   "pick": "WSH ML +361",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+361",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing WSH ML +361 right now."
+  },
+  {
+   "id": "nfl-401873107-PIT-ML-+116",
+   "date": "2026-12-06",
+   "game": "HOU @ PIT",
+   "pick": "PIT ML +116",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+116",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing PIT ML +116 right now."
+  },
+  {
+   "id": "nba-401937102-SAC-ML-+650",
+   "date": "2026-12-06",
+   "game": "SAC @ DEN",
+   "pick": "SAC ML +650",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+650",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing SAC ML +650 right now."
   }
  ]
 }
