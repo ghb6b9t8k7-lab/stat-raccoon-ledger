@@ -1,12 +1,12 @@
 {
  "schema": "stat-raccoon-public-ledger/1",
- "updated": "2026-12-06T09:12:00-05:00",
+ "updated": "2026-12-07T09:10:00-05:00",
  "record": {
-  "wins": 169,
-  "losses": 285,
+  "wins": 172,
+  "losses": 290,
   "pushes": 1,
-  "open": 9,
-  "units_net": -5.66
+  "open": 1,
+  "units_net": -4.76
  },
  "picks": [
   {
@@ -6365,9 +6365,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+292",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "TB 20, LAC 12",
    "why": "DraftKings is listing LAC ML +292 right now."
   },
   {
@@ -6378,9 +6379,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+1160",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.25,
+   "final_score": "DEN 41, MIA 10",
    "why": "DraftKings is listing MIA ML +1160 right now."
   },
   {
@@ -6460,9 +6462,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+245",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "SF 33, NYG 23",
    "why": "FanDuel is listing NYG ML +245 right now."
   },
   {
@@ -6473,9 +6476,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+265",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "MIN 30, CAR 17",
    "why": "FanDuel is listing CAR ML +265 right now."
   },
   {
@@ -6542,9 +6546,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+103",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 0.52,
+   "final_score": "ORL 118, CLE 105",
    "why": "DraftKings is listing ORL ML +103 right now."
   },
   {
@@ -6555,9 +6560,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+361",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 1.8,
+   "final_score": "WSH 115, NY 112",
    "why": "DraftKings is listing WSH ML +361 right now."
   },
   {
@@ -6568,9 +6574,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+116",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 0.58,
+   "final_score": "PIT 13, HOU 10",
    "why": "DraftKings is listing PIT ML +116 right now."
   },
   {
@@ -6581,9 +6588,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+650",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.25,
+   "final_score": "DEN 115, SAC 102",
    "why": "DraftKings is listing SAC ML +650 right now."
   }
  ]
