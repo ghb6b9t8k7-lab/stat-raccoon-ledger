@@ -1,12 +1,12 @@
 {
  "schema": "stat-raccoon-public-ledger/1",
- "updated": "2026-12-07T09:10:00-05:00",
+ "updated": "2026-12-08T09:10:00-05:00",
  "record": {
   "wins": 172,
-  "losses": 290,
+  "losses": 291,
   "pushes": 1,
   "open": 1,
-  "units_net": -4.76
+  "units_net": -5.26
  },
  "picks": [
   {
@@ -6393,9 +6393,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+265",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "SEA 36, DAL 10",
    "why": "FanDuel is listing DAL ML +265 right now."
   },
   {
@@ -6593,6 +6594,19 @@
    "pnl_units": -0.25,
    "final_score": "DEN 115, SAC 102",
    "why": "DraftKings is listing SAC ML +650 right now."
+  },
+  {
+   "id": "nhl-401892881-VGK-ML--112",
+   "date": "2026-12-08",
+   "game": "VGK @ MTL",
+   "pick": "VGK ML -112",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "-112",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing VGK ML -112 right now."
   }
  ]
 }
