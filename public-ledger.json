@@ -1,12 +1,12 @@
 {
  "schema": "stat-raccoon-public-ledger/1",
- "updated": "2026-12-22T09:06:30-05:00",
+ "updated": "2026-12-23T09:08:38-05:00",
  "record": {
-  "wins": 191,
-  "losses": 326,
+  "wins": 193,
+  "losses": 329,
   "pushes": 2,
-  "open": 6,
-  "units_net": -6.99
+  "open": 8,
+  "units_net": -5.84
  },
  "picks": [
   {
@@ -7163,9 +7163,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+310",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "GASO 21, TOL 13",
    "why": "DraftKings is listing TOL ML +310 right now."
   },
   {
@@ -7399,9 +7400,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+200",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 2,
+   "final_score": "STL 2, TB 1",
    "why": "DraftKings is listing STL ML +200 right now."
   },
   {
@@ -7412,9 +7414,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+200",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "DAL 5, CGY 2",
    "why": "DraftKings is listing CGY ML +200 right now."
   },
   {
@@ -7425,9 +7428,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+280",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "WASH 41, ASU 23",
    "why": "DraftKings is listing ASU ML +280 right now."
   },
   {
@@ -7438,10 +7442,102 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+130",
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 0.65,
+   "final_score": "DAL 128, GS 118",
+   "why": "DraftKings is listing DAL ML +130 right now."
+  },
+  {
+   "id": "nba-401910176-BKN-ML-+392",
+   "date": "2026-12-23",
+   "game": "SA @ BKN",
+   "pick": "BKN ML +392",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+392",
    "status": "open",
    "result": null,
    "pnl_units": null,
-   "why": "DraftKings is listing DAL ML +130 right now."
+   "why": "DraftKings is listing BKN ML +392 right now."
+  },
+  {
+   "id": "nfl-401873145-IND-ML-+295",
+   "date": "2026-12-23",
+   "game": "CIN @ IND",
+   "pick": "IND ML +295",
+   "market": "moneyline",
+   "book": "FanDuel",
+   "odds": "+295",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "FanDuel is listing IND ML +295 right now."
+  },
+  {
+   "id": "nfl-401873147-WSH-ML-+270",
+   "date": "2026-12-23",
+   "game": "WSH @ MIN",
+   "pick": "WSH ML +270",
+   "market": "moneyline",
+   "book": "FanDuel",
+   "odds": "+270",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "FanDuel is listing WSH ML +270 right now."
+  },
+  {
+   "id": "nfl-401873148-ARI-ML-+240",
+   "date": "2026-12-23",
+   "game": "ARI @ NO",
+   "pick": "ARI ML +240",
+   "market": "moneyline",
+   "book": "FanDuel",
+   "odds": "+240",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "FanDuel is listing ARI ML +240 right now."
+  },
+  {
+   "id": "nfl-401873151-NYJ-ML--126",
+   "date": "2026-12-23",
+   "game": "NE @ NYJ",
+   "pick": "NYJ ML -126",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "-126",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing NYJ ML -126 right now."
+  },
+  {
+   "id": "nfl-401873149-CLE-ML-+124",
+   "date": "2026-12-23",
+   "game": "CLE @ BAL",
+   "pick": "CLE ML +124",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+124",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing CLE ML +124 right now."
+  },
+  {
+   "id": "nfl-401873155-NYG-ML-+225",
+   "date": "2026-12-23",
+   "game": "NYG @ DET",
+   "pick": "NYG ML +225",
+   "market": "moneyline",
+   "book": "FanDuel",
+   "odds": "+225",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "FanDuel is listing NYG ML +225 right now."
   }
  ]
 }
