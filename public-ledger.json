@@ -1,12 +1,12 @@
 {
  "schema": "stat-raccoon-public-ledger/1",
- "updated": "2026-12-23T09:08:38-05:00",
+ "updated": "2026-12-24T09:04:45-05:00",
  "record": {
   "wins": 193,
-  "losses": 329,
+  "losses": 331,
   "pushes": 2,
-  "open": 8,
-  "units_net": -5.84
+  "open": 7,
+  "units_net": -6.84
  },
  "picks": [
   {
@@ -7345,9 +7345,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+280",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "AFA 31, UTSA 7",
    "why": "DraftKings is listing UTSA ML +280 right now."
   },
   {
@@ -7456,9 +7457,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+392",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "SA 94, BKN 90",
    "why": "DraftKings is listing BKN ML +392 right now."
   },
   {
@@ -7538,6 +7540,19 @@
    "result": null,
    "pnl_units": null,
    "why": "FanDuel is listing NYG ML +225 right now."
+  },
+  {
+   "id": "nfl-401873142-DEN-ML-+151",
+   "date": "2026-12-24",
+   "game": "BUF @ DEN",
+   "pick": "DEN ML +151",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+151",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing DEN ML +151 right now."
   }
  ]
 }
