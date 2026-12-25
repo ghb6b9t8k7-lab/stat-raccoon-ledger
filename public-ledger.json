@@ -5,7 +5,7 @@
   "wins": 193,
   "losses": 331,
   "pushes": 2,
-  "open": 7,
+  "open": 9,
   "units_net": -6.84
  },
  "picks": [
@@ -7553,6 +7553,32 @@
    "result": null,
    "pnl_units": null,
    "why": "DraftKings is listing DEN ML +151 right now."
+  },
+  {
+   "id": "nba-401909099-LAL-ML--104",
+   "date": "2026-12-25",
+   "game": "PHI @ LAL",
+   "pick": "LAL ML -104",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "-104",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing LAL ML -104 right now."
+  },
+  {
+   "id": "nhl-401892998-CBJ-ML-+160",
+   "date": "2026-12-25",
+   "game": "CBJ @ WSH",
+   "pick": "CBJ ML +160",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+160",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing CBJ ML +160 right now."
   }
  ]
 }
