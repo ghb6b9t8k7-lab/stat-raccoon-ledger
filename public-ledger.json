@@ -1,12 +1,12 @@
 {
  "schema": "stat-raccoon-public-ledger/1",
- "updated": "2026-12-24T09:04:45-05:00",
+ "updated": "2026-12-26T09:04:26-05:00",
  "record": {
   "wins": 193,
-  "losses": 331,
+  "losses": 333,
   "pushes": 2,
   "open": 9,
-  "units_net": -6.84
+  "units_net": -7.84
  },
  "picks": [
   {
@@ -7549,9 +7549,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+151",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "BUF 24, DEN 20",
    "why": "DraftKings is listing DEN ML +151 right now."
   },
   {
@@ -7562,9 +7563,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "-104",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "PHI 126, LAL 104",
    "why": "DraftKings is listing LAL ML -104 right now."
   },
   {
@@ -7579,6 +7581,32 @@
    "result": null,
    "pnl_units": null,
    "why": "DraftKings is listing CBJ ML +160 right now."
+  },
+  {
+   "id": "nba-401910188-CHA-ML-+179",
+   "date": "2026-12-26",
+   "game": "CHA @ ATL",
+   "pick": "CHA ML +179",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+179",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing CHA ML +179 right now."
+  },
+  {
+   "id": "nba-401910194-LAC-ML-+276",
+   "date": "2026-12-26",
+   "game": "MEM @ LAC",
+   "pick": "LAC ML +276",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+276",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing LAC ML +276 right now."
   }
  ]
 }
