@@ -1,12 +1,12 @@
 {
  "schema": "stat-raccoon-public-ledger/1",
- "updated": "2026-12-26T09:04:26-05:00",
+ "updated": "2026-12-27T09:07:51-05:00",
  "record": {
-  "wins": 193,
-  "losses": 333,
+  "wins": 195,
+  "losses": 336,
   "pushes": 2,
-  "open": 9,
-  "units_net": -7.84
+  "open": 12,
+  "units_net": -6.2
  },
  "picks": [
   {
@@ -7471,9 +7471,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+295",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "CIN 41, IND 23",
    "why": "FanDuel is listing IND ML +295 right now."
   },
   {
@@ -7484,9 +7485,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+270",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 1.35,
+   "final_score": "WSH 17, MIN 10",
    "why": "FanDuel is listing WSH ML +270 right now."
   },
   {
@@ -7577,9 +7579,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+160",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "WSH 6, CBJ 4",
    "why": "DraftKings is listing CBJ ML +160 right now."
   },
   {
@@ -7590,9 +7593,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+179",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 1.79,
+   "final_score": "CHA 111, ATL 107",
    "why": "DraftKings is listing CHA ML +179 right now."
   },
   {
@@ -7603,10 +7607,115 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+276",
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "MEM 122, LAC 100",
+   "why": "DraftKings is listing LAC ML +276 right now."
+  },
+  {
+   "id": "nba-401910197-CHA-ML-+315",
+   "date": "2026-12-27",
+   "game": "CHA @ MIA",
+   "pick": "CHA ML +315",
+   "market": "moneyline",
+   "book": "FanDuel",
+   "odds": "+315",
    "status": "open",
    "result": null,
    "pnl_units": null,
-   "why": "DraftKings is listing LAC ML +276 right now."
+   "why": "FanDuel is listing CHA ML +315 right now."
+  },
+  {
+   "id": "nba-401910198-BKN-ML-+396",
+   "date": "2026-12-27",
+   "game": "BKN @ NY",
+   "pick": "BKN ML +396",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+396",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing BKN ML +396 right now."
+  },
+  {
+   "id": "nba-401910200-SAC-ML-+114",
+   "date": "2026-12-27",
+   "game": "UTAH @ SAC",
+   "pick": "SAC ML +114",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+114",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing SAC ML +114 right now."
+  },
+  {
+   "id": "nhl-401893006-CBJ-ML-+150",
+   "date": "2026-12-27",
+   "game": "EDM @ CBJ",
+   "pick": "CBJ ML +150",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+150",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing CBJ ML +150 right now."
+  },
+  {
+   "id": "nba-401910203-IND-ML-+340",
+   "date": "2026-12-27",
+   "game": "IND @ DEN",
+   "pick": "IND ML +340",
+   "market": "moneyline",
+   "book": "FanDuel",
+   "odds": "+340",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "FanDuel is listing IND ML +340 right now."
+  },
+  {
+   "id": "nhl-401893011-ANA-ML-+146",
+   "date": "2026-12-27",
+   "game": "COL @ ANA",
+   "pick": "ANA ML +146",
+   "market": "moneyline",
+   "book": "FanDuel",
+   "odds": "+146",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "FanDuel is listing ANA ML +146 right now."
+  },
+  {
+   "id": "nba-401910205-LAC-ML-+279",
+   "date": "2026-12-27",
+   "game": "PHI @ LAC",
+   "pick": "LAC ML +279",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+279",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing LAC ML +279 right now."
+  },
+  {
+   "id": "cfb-401874320-IOWA-ML-+300",
+   "date": "2026-12-27",
+   "game": "IOWA @ ND",
+   "pick": "IOWA ML +300",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+300",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing IOWA ML +300 right now."
   }
  ]
 }
