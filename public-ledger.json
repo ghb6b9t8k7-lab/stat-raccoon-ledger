@@ -1,12 +1,12 @@
 {
  "schema": "stat-raccoon-public-ledger/1",
- "updated": "2026-12-27T09:07:51-05:00",
+ "updated": "2026-12-28T09:06:15-05:00",
  "record": {
-  "wins": 195,
-  "losses": 336,
+  "wins": 198,
+  "losses": 343,
   "pushes": 2,
-  "open": 12,
-  "units_net": -6.2
+  "open": 4,
+  "units_net": -7
  },
  "picks": [
   {
@@ -7499,9 +7499,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+240",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "NO 41, ARI 16",
    "why": "FanDuel is listing ARI ML +240 right now."
   },
   {
@@ -7512,9 +7513,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "-126",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 0.4,
+   "final_score": "NYJ 34, NE 0",
    "why": "DraftKings is listing NYJ ML -126 right now."
   },
   {
@@ -7525,9 +7527,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+124",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "BAL 23, CLE 20",
    "why": "DraftKings is listing CLE ML +124 right now."
   },
   {
@@ -7621,9 +7624,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+315",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 1.57,
+   "final_score": "CHA 129, MIA 123",
    "why": "FanDuel is listing CHA ML +315 right now."
   },
   {
@@ -7634,9 +7638,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+396",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "NY 115, BKN 106",
    "why": "DraftKings is listing BKN ML +396 right now."
   },
   {
@@ -7647,9 +7652,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+114",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "UTAH 122, SAC 117",
    "why": "DraftKings is listing SAC ML +114 right now."
   },
   {
@@ -7660,9 +7666,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+150",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "EDM 4, CBJ 3",
    "why": "DraftKings is listing CBJ ML +150 right now."
   },
   {
@@ -7673,9 +7680,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+340",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "DEN 125, IND 102",
    "why": "FanDuel is listing IND ML +340 right now."
   },
   {
@@ -7686,9 +7694,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+146",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 0.73,
+   "final_score": "ANA 4, COL 3",
    "why": "FanDuel is listing ANA ML +146 right now."
   },
   {
@@ -7699,9 +7708,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+279",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "PHI 119, LAC 117",
    "why": "DraftKings is listing LAC ML +279 right now."
   },
   {
@@ -7716,6 +7726,32 @@
    "result": null,
    "pnl_units": null,
    "why": "DraftKings is listing IOWA ML +300 right now."
+  },
+  {
+   "id": "cfb-401915453-DUKE-ML-+295",
+   "date": "2026-12-28",
+   "game": "DUKE @ ARIZ",
+   "pick": "DUKE ML +295",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+295",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing DUKE ML +295 right now."
+  },
+  {
+   "id": "nba-401910208-CLE-ML-+319",
+   "date": "2026-12-28",
+   "game": "CLE @ BOS",
+   "pick": "CLE ML +319",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+319",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing CLE ML +319 right now."
   }
  ]
 }
