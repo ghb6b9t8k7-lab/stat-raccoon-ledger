@@ -1,12 +1,12 @@
 {
  "schema": "stat-raccoon-public-ledger/1",
- "updated": "2026-12-29T09:06:20-05:00",
+ "updated": "2026-12-30T09:10:14-05:00",
  "record": {
-  "wins": 198,
-  "losses": 346,
+  "wins": 199,
+  "losses": 352,
   "pushes": 2,
-  "open": 11,
-  "units_net": -8.5
+  "open": 8,
+  "units_net": -11.55
  },
  "picks": [
   {
@@ -7764,9 +7764,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+170",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -1,
+   "final_score": "ATL 112, CHI 111",
    "why": "DraftKings is listing CHI ML +170 right now."
   },
   {
@@ -7777,9 +7778,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+120",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 1.2,
+   "final_score": "NSH 5, TB 4",
    "why": "DraftKings is listing NSH ML +120 right now."
   },
   {
@@ -7790,9 +7792,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+466",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.25,
+   "final_score": "OKC 116, MIL 104",
    "why": "DraftKings is listing MIL ML +466 right now."
   },
   {
@@ -7803,9 +7806,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+154",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -1,
+   "final_score": "VGK 5, CHI 2",
    "why": "DraftKings is listing CHI ML +154 right now."
   },
   {
@@ -7816,9 +7820,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+176",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -1,
+   "final_score": "COL 5, STL 3",
    "why": "FanDuel is listing STL ML +176 right now."
   },
   {
@@ -7829,9 +7834,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+280",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "POR 132, BKN 118",
    "why": "FanDuel is listing BKN ML +280 right now."
   },
   {
@@ -7842,9 +7848,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+313",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "PHI 128, SAC 85",
    "why": "DraftKings is listing SAC ML +313 right now."
   },
   {
@@ -7885,6 +7892,58 @@
    "result": null,
    "pnl_units": null,
    "why": "DraftKings is listing OHIO ML +310 right now."
+  },
+  {
+   "id": "nhl-401893032-BOS-ML-+114",
+   "date": "2026-12-30",
+   "game": "EDM @ BOS",
+   "pick": "BOS ML +114",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+114",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing BOS ML +114 right now."
+  },
+  {
+   "id": "nfl-401873166-TEN-ML-+115",
+   "date": "2026-12-30",
+   "game": "PIT @ TEN",
+   "pick": "TEN ML +115",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+115",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing TEN ML +115 right now."
+  },
+  {
+   "id": "nfl-401873170-PHI-ML-+1100",
+   "date": "2026-12-30",
+   "game": "PHI @ SF",
+   "pick": "PHI ML +1100",
+   "market": "moneyline",
+   "book": "FanDuel",
+   "odds": "+1100",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "FanDuel is listing PHI ML +1100 right now."
+  },
+  {
+   "id": "nfl-401873157-DEN-ML--144",
+   "date": "2026-12-30",
+   "game": "DEN @ NE",
+   "pick": "DEN ML -144",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "-144",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing DEN ML -144 right now."
   }
  ]
 }
