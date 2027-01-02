@@ -1,12 +1,12 @@
 {
  "schema": "stat-raccoon-public-ledger/1",
- "updated": "2027-01-01T09:07:39-05:00",
+ "updated": "2027-01-02T09:09:52-05:00",
  "record": {
-  "wins": 199,
-  "losses": 356,
+  "wins": 201,
+  "losses": 357,
   "pushes": 2,
-  "open": 11,
-  "units_net": -13.55
+  "open": 15,
+  "units_net": -11.88
  },
  "picks": [
   {
@@ -7723,9 +7723,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+300",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "loss",
+   "pnl_units": -0.5,
+   "final_score": "ND 34, IOWA 21",
    "why": "DraftKings is listing IOWA ML +300 right now."
   },
   {
@@ -8009,9 +8010,10 @@
    "market": "moneyline",
    "book": "DraftKings",
    "odds": "+130",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 0.65,
+   "final_score": "CHI 3, BOS 2",
    "why": "DraftKings is listing CHI ML +130 right now."
   },
   {
@@ -8022,9 +8024,10 @@
    "market": "moneyline",
    "book": "FanDuel",
    "odds": "+610",
-   "status": "open",
-   "result": null,
-   "pnl_units": null,
+   "status": "settled",
+   "result": "win",
+   "pnl_units": 1.52,
+   "final_score": "DAL 114, HOU 104",
    "why": "FanDuel is listing DAL ML +610 right now."
   },
   {
@@ -8039,6 +8042,97 @@
    "result": null,
    "pnl_units": null,
    "why": "FanDuel is listing NYJ ML +168 right now."
+  },
+  {
+   "id": "nhl-401893054-CGY-ML-+145",
+   "date": "2027-01-02",
+   "game": "CGY @ WPG",
+   "pick": "CGY ML +145",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+145",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing CGY ML +145 right now."
+  },
+  {
+   "id": "nhl-401893055-SJ-ML-+125",
+   "date": "2027-01-02",
+   "game": "TOR @ SJ",
+   "pick": "SJ ML +125",
+   "market": "moneyline",
+   "book": "FanDuel",
+   "odds": "+125",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "FanDuel is listing SJ ML +125 right now."
+  },
+  {
+   "id": "nba-401910245-DAL-ML-+196",
+   "date": "2027-01-02",
+   "game": "DAL @ ATL",
+   "pick": "DAL ML +196",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+196",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing DAL ML +196 right now."
+  },
+  {
+   "id": "nba-401910247-UTAH-ML-+480",
+   "date": "2027-01-02",
+   "game": "UTAH @ OKC",
+   "pick": "UTAH ML +480",
+   "market": "moneyline",
+   "book": "FanDuel",
+   "odds": "+480",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "FanDuel is listing UTAH ML +480 right now."
+  },
+  {
+   "id": "nhl-401893056-CHI-ML-+240",
+   "date": "2027-01-02",
+   "game": "CHI @ DAL",
+   "pick": "CHI ML +240",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "+240",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing CHI ML +240 right now."
+  },
+  {
+   "id": "nba-401910249-SAC-ML-+500",
+   "date": "2027-01-02",
+   "game": "SAC @ PHX",
+   "pick": "SAC ML +500",
+   "market": "moneyline",
+   "book": "FanDuel",
+   "odds": "+500",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "FanDuel is listing SAC ML +500 right now."
+  },
+  {
+   "id": "nhl-401893057-LA-ML--110",
+   "date": "2027-01-02",
+   "game": "NJ @ LA",
+   "pick": "LA ML -110",
+   "market": "moneyline",
+   "book": "DraftKings",
+   "odds": "-110",
+   "status": "open",
+   "result": null,
+   "pnl_units": null,
+   "why": "DraftKings is listing LA ML -110 right now."
   }
  ]
 }
